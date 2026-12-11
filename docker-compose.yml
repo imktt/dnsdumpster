@@ -1,0 +1,8 @@
+services:
+  bot:
+    build: .
+    container_name: dnsdumpster-bot
+    environment:
+      - TELEGRAM_BOT_TOKEN=${TELEGRAM_BOT_TOKEN}
+      - TELEGRAM_ALLOWED_IDS=${TELEGRAM_ALLOWED_IDS:-}
+    restart: unless-stopped

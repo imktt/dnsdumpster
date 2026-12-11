@@ -1,0 +1,8 @@
+requests
+dnspython
+simplejson
+ip2geotools
+ipwhois
+wafw00f
+graphviz
+python-telegram-bot>=20.7,<22.0
